@@ -102,7 +102,7 @@ Li, Z., 等 (审稿中). <em>反馈讨论如何影响医学生临床推理能力
 <div class="publication-item">
 Li, Z., 等 (准备中). <em>同伴对话赋能情境化学习：生物与健康领域的干预研究。</em>
 </div>
-<p>另有5篇发表，详见 ORCID：<a href="https://orcid.org/0009-0007-2223-8940">https://orcid.org/0009-0007-2223-8940</a></p>
+<p>另有6篇发表，详见 ORCID：<a href="https://orcid.org/0009-0007-2223-8940">https://orcid.org/0009-0007-2223-8940</a></p>
 
 <hr>
 
@@ -249,6 +249,16 @@ Li, Z., 等 (准备中). <em>同伴对话赋能情境化学习：生物与健康
 <hr>
 
 <h2>工作经历</h2>
+
+<div class="experience-item">
+<div class="experience-header">
+  <span class="experience-title">初级科研软件工程师 | 莱顿大学环境科学研究所（CML）</span>
+  <span class="experience-date">2026年12月至今</span>
+</div>
+<ul>
+<li>在 CML 工业生态学方向为可持续性科学研究开发科研软件。</li>
+</ul>
+</div>
 
 <div class="experience-item">
 <div class="experience-header">

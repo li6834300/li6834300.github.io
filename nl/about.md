@@ -100,7 +100,7 @@ Li, Z., et al. (onder review). <em>How feedback discussions influence medical st
 <div class="publication-item">
 Li, Z., et al. (in voorbereiding). <em>Contextualized learning empowered by peer dialogue: An intervention in Biology and Health.</em>
 </div>
-<p>Nog 5 publicaties beschikbaar via ORCID: <a href="https://orcid.org/0009-0007-2223-8940">https://orcid.org/0009-0007-2223-8940</a></p>
+<p>Nog 6 publicaties beschikbaar via ORCID: <a href="https://orcid.org/0009-0007-2223-8940">https://orcid.org/0009-0007-2223-8940</a></p>
 
 <hr>
 
@@ -231,6 +231,16 @@ Li, Z., et al. (in voorbereiding). <em>Contextualized learning empowered by peer
 <hr>
 
 <h2>Werkervaring</h2>
+
+<div class="experience-item">
+<div class="experience-header">
+  <span class="experience-title">Junior Research Software Engineer | Centrum voor Milieuwetenschappen (CML), Universiteit Leiden</span>
+  <span class="experience-date">DEC 2026 – HEDEN</span>
+</div>
+<ul>
+<li>Bouwt onderzoekssoftware voor duurzaamheidswetenschap binnen de Industrial Ecology-omgeving van het CML.</li>
+</ul>
+</div>
 
 <div class="experience-item">
 <div class="experience-header">
